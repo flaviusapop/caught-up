@@ -99,6 +99,30 @@
  ],
  "videos": [
   {
+   "id": "JNexz3Tbiu8",
+   "url": "https://www.youtube.com/watch?v=JNexz3Tbiu8",
+   "title": "Build the Workshop Before the Software Factory — Armin Ronacher, Earendil",
+   "date": "2026-11-22",
+   "topics": [],
+   "caption_source": true,
+   "overview": "Armin Ronacher argues that coding agents should support a carefully managed software workshop focused on ambition and quality, rather than simply a factory producing more software. Drawing on his own usage data, he describes human attention and understanding as continuing constraints, then explores durable agents and code-based orchestration as ways to manage longer-running, resource-conscious workflows.",
+   "key_points": [
+    "Ronacher attributes substantial capability gains to better models rather than changes to his coding agent’s core harness; he says many older prompting techniques and a performance-improvement plugin have become unnecessary.",
+    "His session analysis reportedly shows fewer corrections and a rise in 90th-percentile task runtime from roughly two and a half minutes to at least 14 minutes, while his daily prompting volume remains approximately flat.",
+    "Starting projects has become easier than maintaining them: he reports creating 141 repositories but regularly returning to only around 10–15 projects.",
+    "Engineering judgment remains necessary to reject technically completed but incoherent solutions, control complexity, and preserve understanding as agents accelerate implementation.",
+    "Cheap custom implementations can undermine interoperability. Ronacher argues for shared specifications, open formats, and human collaboration rather than automatically choosing forks or independent rewrites.",
+    "For longer tasks, he advocates restartable and suspendable agents; for large workflows, he describes JavaScript orchestration and inexpensive classifiers that avoid routing every decision through an LLM’s context."
+   ],
+   "summary": [
+    "Ronacher opens with an atelier or workshop analogy: advanced tools should enable more ambitious, higher-quality work, not merely greater output. He says the coding agent he uses has retained essentially the same core tools for a year while becoming substantially more capable through model improvements. In analyses of his own default-configuration sessions, corrections declined and 90th-percentile task runtime increased from about two and a half minutes to 14 minutes or more. He also observes increasing Bash use without corresponding configuration changes, presenting these patterns as model-driven behavioral changes rather than harness improvements.",
+    "The central constraint, he argues, is human attention. His daily prompt count stays around 120–190 while agent activity grows beyond his working day; meanwhile, 141 newly started projects translate into only about 10–15 maintained regularly. A friend even stopped a fully automated open-source maintenance workflow after losing interest and reallocating token spending. Ronacher therefore emphasizes knowing when to push back: completing a requested goal does not guarantee coherent design or manageable complexity. Comparing his contributions with his non-engineer son’s agent-assisted pull requests, he argues that engineering experience still affects quality. To preserve understanding without always reading code, he requests short executive summaries and a typeset HTML explanation before verification, roughly 70% through a task.",
+    "He then warns that easier implementation can produce incompatible software. A crafted tar archive interpreted differently by different implementations illustrates why shared specifications and agreed interpretations matter. He favors fewer dependencies but cautions against uncontrolled reinvention and excessive forking instead of upstream collaboration. He welcomes work on verification, native performance, memory efficiency, and memory-safe languages, while acknowledging immature verification tooling. Finally, he identifies useful harness changes: durable agents should restart, suspend, and resume, including suspending sandboxes during discounted but delayed inference. Code mode can use JavaScript to compose tool calls, subagents, and classifiers without repeatedly passing everything through model context. His example routes 3,000 support requests toward agent work or requests for customer feedback using inexpensive decision models at workflow branches. He closes by urging more enjoyable, ambitious software rather than building everything merely because it is possible."
+   ],
+   "caveats": [],
+   "action_items": []
+  },
+  {
    "id": "GKSQYbELDzw",
    "url": "https://www.youtube.com/watch?v=GKSQYbELDzw",
    "title": "What Runs Where? Local AI in Production — Ahmad Osman, Osmantic",
@@ -344,7 +368,7 @@
    "action_items": []
   }
  ],
- "coverage": "Talks published Nov 16–Nov 21, 2026, taken from a draft preview that covers rolling window Nov 15, 10:39:43 UTC to Nov 22, 10:39:43 UTC (end exclusive). This is not a complete calendar-week inventory, and the preview says its completeness is not conclusively verified.",
+ "coverage": "Talks published Nov 16–Nov 22, 2026, taken from draft previews that cover rolling windows Nov 15, 10:39:43 UTC to Nov 22, 10:39:43 UTC (end exclusive) and Nov 21, 00:05 +02:00 to Nov 28, 00:05 +02:00 (end exclusive). This is not a complete calendar-week inventory, and the preview says its completeness is not conclusively verified.",
  "partial": "Partial week: talks published later in this week may be added when the next preview arrives.",
  "concept_note": "Editorial synthesis written for the draft preview, across all talks in its window (some are in the previous week). Speaker and company claims are reported as made, not independently fact-checked."
 }
