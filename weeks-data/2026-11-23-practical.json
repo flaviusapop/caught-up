@@ -1,0 +1,256 @@
+{
+ "week": 48,
+ "start": "2026-11-23",
+ "window": "Mon Nov 23, 2026 00:00 to Sun Nov 29, 2026 23:59, Europe/Bucharest",
+ "method": "Kept only posts that describe a concrete, reusable workflow, skill, prompt, setup or routine the author actually ran; dropped news, opinions, memes, jailbreaks, questions with no worked answer from the author, video-only showcases, repackaged summaries of someone else’s workflow, gated lead magnets, token and points promotions, and vendor marketing, and kept one copy per workflow. Each post was scored inside its own platform (X: likes + reposts × 2 + replies; Reddit: score + comments × 2), given a percentile inside that platform ((N − rank + 1) / N), and the two platforms were merged by percentile. Ties went to the post with the larger lead over the next post on its own platform.",
+ "pools": {
+  "reddit": 5,
+  "x": 8
+ },
+ "items": [
+  {
+   "rank": 1,
+   "title": "Two years of Claude-built games for a brother who plays with two head buttons",
+   "platform": "reddit",
+   "author": "u/acrolicious",
+   "community": "r/ClaudeAI",
+   "url": "https://reddit.com/r/ClaudeAI/comments/1y61dgi/over_two_years_and_with_no_programming_background/",
+   "posted_at": "2026-11-26T15:35:59+02:00",
+   "engagement": {
+    "score": 3267,
+    "comments": 112
+   },
+   "native_score": 3491,
+   "percentile": 1.0,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 2,
+   "title": "Five habits Phil Schmid changed in his coding-agent setup for Gemini 4 Neon",
+   "platform": "x",
+   "author": "@_philschmid",
+   "url": "https://x.com/_philschmid/status/2125579472594223340",
+   "posted_at": "2026-11-25T15:16:52+02:00",
+   "engagement": {
+    "likes": 1843,
+    "reposts": 119,
+    "replies": 184,
+    "bookmarks": 2576
+   },
+   "native_score": 2265,
+   "percentile": 1.0,
+   "summary": "After weeks of evals and daily building, the author cut his setup back: a one-screen user-level GEMINI.md with safety limits and reply preferences only; each tool rule stated once in the tool’s JSON schema, with few-shot examples deleted; most project AGENTS.md and GEMINI.md files deleted, keeping only real gotchas and moving domain workflows into small skills listed in a one-line index; reference screenshots and rendered-output checks for visual work; and a short handoff file (goal, verified decisions, exact file paths) or a session fork instead of mid-task compaction.",
+   "try_it": "Open your global rules file and delete every rule that bans a style; replace them with one line asking the agent to match the surrounding code, then move any task-specific instructions into a skill.",
+   "caveats": "The before/after effects are the author’s own observations; he works at Google and the post is written for Gemini 4 Neon, so test whether the same cuts help other models."
+  },
+  {
+   "rank": 3,
+   "title": "A /process-x-bookmarks skill that turns saved papers into tagged, linked entries with extracted evals",
+   "platform": "x",
+   "author": "@NielsRogge",
+   "url": "https://x.com/NielsRogge/status/2124861349952188519",
+   "posted_at": "2026-11-23T15:43:18+02:00",
+   "engagement": {
+    "likes": 242,
+    "reposts": 10,
+    "replies": 6,
+    "bookmarks": 311
+   },
+   "native_score": 268,
+   "percentile": 0.875,
+   "summary": "The author runs a skill called /process-x-bookmarks over what he saves on X. For each saved paper it makes the paper available on Papers with Code, adds tags, a GitHub repo and more, and extracts the evals from it.",
+   "try_it": "Write a small skill that reads your recent X bookmarks and, for each one, outputs a single line with the topic, the main link and one sentence on why you saved it.",
+   "caveats": "The post gives the three steps only, not the skill’s code; the author works on Papers with Code, the site the skill fills."
+  },
+  {
+   "rank": 4,
+   "title": "An agent sculpting in Blender with real brushes, checked after each pass against a 3D guide",
+   "platform": "reddit",
+   "author": "u/Delicious-Shower8401",
+   "community": "r/ClaudeAI",
+   "url": "https://reddit.com/r/ClaudeAI/comments/1y4pwnh/ai_sculpting_is_here_fable_52_made_32139_real/",
+   "posted_at": "2026-11-24T23:49:51+02:00",
+   "engagement": {
+    "score": 637,
+    "comments": 45
+   },
+   "native_score": 727,
+   "percentile": 0.8,
+   "summary": "The author had Claude Fable 5.2, run through Hermes Agent, write and run a script that sculpts a wolf mask in Blender 4.5 with the stock brushes: 700 clay balls fused into a base, then 32,139 Grab, Draw, Smooth and Paint strokes, big brushes first. Because the script can’t see the clay, after every pass it measures the clay against a 3D guide made from the concept picture and strokes where they differ most. A run takes 10.5 minutes, saves a Blender file after each stage, and took three versions to get right.",
+   "try_it": "When an agent produces something it cannot see, give it a measurable reference and make it compare its output to that reference after every pass, fixing the biggest gap first.",
+   "caveats": "The $1.48 cost excludes the Claude subscription tokens; the author calls it mostly a fun experiment and says an AI 3D generator is simpler if you just need a mesh."
+  },
+  {
+   "rank": 5,
+   "title": "One audit prompt that found silent truncation and 17 duplicate skills in an agent setup",
+   "platform": "x",
+   "author": "@ulusoyapps",
+   "url": "https://x.com/ulusoyapps/status/2125619735656022135",
+   "posted_at": "2026-11-25T17:56:51+02:00",
+   "engagement": {
+    "likes": 184,
+    "reposts": 9,
+    "replies": 5,
+    "bookmarks": 381
+   },
+   "native_score": 207,
+   "percentile": 0.75,
+   "summary": "The author pointed his coding agent at Phil Schmid’s post on simplifying agent context and asked it to “Review this blog post and audit our AGENTS.md, CLAUDE.md, agent rules, and skills.” On the first pass it found silent truncation in his rules file and 17 duplicate skills.",
+   "try_it": "Paste that prompt into your coding agent with a link to a guide you trust and ask for a list of duplicates, contradictions and truncated files before changing anything.",
+   "caveats": "One run on one repo, with two findings reported and no before/after numbers."
+  }
+ ],
+ "runners_up": [
+  {
+   "rank": 6,
+   "title": "A GTM engineer’s three-tier agent stack and the 30-day transcript audit behind it",
+   "platform": "x",
+   "author": "@KesselmanF",
+   "url": "https://x.com/KesselmanF/status/2125958036812337506",
+   "posted_at": "2026-11-26T16:21:09+02:00",
+   "engagement": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 16,
+    "bookmarks": 1
+   },
+   "native_score": 22,
+   "percentile": 0.625,
+   "summary": "The author separates a personal meta-agent (Grok Bot, never touching code), a dev harness and a production GTM harness. Auditing 30 days of his own Claude Code transcripts, he found nearly $12,000 at list price against $316 on OpenRouter, with 66% of the Claude Code bill going to cache reads. He now starts fresh sessions, forces a handoff at 400k tokens with a PostToolUse hook, and forbids dumping whole files or raw build logs into context.",
+   "try_it": "Add up one month of your coding-agent token use by type and check how much is cache reads before changing models.",
+   "caveats": "The cost figures are list price from the author’s own audit of his own sessions."
+  },
+  {
+   "rank": 7,
+   "title": "This is ridiculous",
+   "platform": "reddit",
+   "author": "u/Jonathan_Rivera",
+   "community": "r/hermesagent",
+   "url": "https://reddit.com/r/hermesagent/comments/1y4syaw/this_is_ridiculous/",
+   "posted_at": "2026-11-25T02:03:11+02:00",
+   "engagement": {
+    "score": 229,
+    "comments": 57
+   },
+   "native_score": 343,
+   "percentile": 0.6,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 8,
+   "title": "First software-factory run: Claude Code, Workmux and Beads",
+   "platform": "x",
+   "author": "@MatijaSosic",
+   "url": "https://x.com/MatijaSosic/status/2125626577547575768",
+   "posted_at": "2026-11-25T18:24:02+02:00",
+   "engagement": {
+    "likes": 12,
+    "reposts": 0,
+    "replies": 8,
+    "bookmarks": 4
+   },
+   "native_score": 20,
+   "percentile": 0.5,
+   "summary": "For an internal team app, the author built a prototype step by step with Claude Code (Opus 5), then listed and refined the features he wanted, and let Workmux orchestrate agents against Beads issues unattended.",
+   "try_it": "Get a working prototype by hand first, then write the feature list as issues before letting agents run unattended.",
+   "caveats": "No result yet; the post was written before the unattended run finished."
+  },
+  {
+   "rank": 9,
+   "title": "17 days running a self-repairing game agent, judged by before/after failure rates",
+   "platform": "reddit",
+   "author": "u/IndiBestEngineer",
+   "community": "r/AI_Agents",
+   "url": "https://reddit.com/r/AI_Agents/comments/1y45n0k/17_days_running_a_selfrepairing_game_agent_the/",
+   "posted_at": "2026-11-24T08:03:02+02:00",
+   "engagement": {
+    "score": 10,
+    "comments": 54
+   },
+   "native_score": 118,
+   "percentile": 0.4,
+   "summary": "An agent plays an MMO about 20 hours a day; repeated failures become tickets, and a separate coding agent writes a fix plus a replay test from the real episode that must fail without the fix. A judge compares failure rate per opportunity before and after with a minimum sample: death loops fell from 8.1% (7 of 86) to 0% (0 of 59), after the judge rejected a first fix that targeted the wrong cause.",
+   "try_it": "For each agent fix, keep a replay of the real failure that fails without the fix, and compare the failure rate before and after instead of trusting green tests.",
+   "caveats": "Numbers are from one ticket in the author’s own system."
+  },
+  {
+   "rank": 10,
+   "title": "One small Markdown file per fact as coding-agent memory",
+   "platform": "x",
+   "author": "@AvinashDalvi_",
+   "url": "https://x.com/AvinashDalvi_/status/2125122250026488144",
+   "posted_at": "2026-11-24T09:00:01+02:00",
+   "engagement": {
+    "likes": 10,
+    "reposts": 0,
+    "replies": 7,
+    "bookmarks": 1
+   },
+   "native_score": 17,
+   "percentile": 0.375,
+   "summary": "The author’s coding agent keeps one small Markdown file per fact (who he is, writing preferences, decisions) plus one index file; each session reads the index and picks what it needs. He can edit it himself and track changes in git.",
+   "try_it": "Create a memory index file that lists one-line descriptions of separate fact files, and tell your agent to read only the index at session start.",
+   "caveats": "He notes it stops working at large multi-user scale."
+  },
+  {
+   "rank": 11,
+   "title": "Splitting work between Claude Code and Grok Bot",
+   "platform": "x",
+   "author": "@shawntenam",
+   "url": "https://x.com/shawntenam/status/2125267817037549802",
+   "posted_at": "2026-11-24T18:38:27+02:00",
+   "engagement": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 6,
+    "bookmarks": 3
+   },
+   "native_score": 12,
+   "percentile": 0.25,
+   "summary": "The author, a founder and GTM engineer, gives Claude Code builds, prototypes and design (plan mode first, /effort max, several windows on a Mac mini) and gives Grok Bot repeating work once it is built: GTM automation, comms, Slack and connector work.",
+   "try_it": "List your recurring agent tasks and move the ones that repeat after they are built to a scheduled assistant.",
+   "caveats": "The rest of the guide is in replies that were not read."
+  },
+  {
+   "rank": 12,
+   "title": "My coding agents aren’t allowed to mark their own work as done",
+   "platform": "reddit",
+   "author": "u/IndiBestEngineer",
+   "community": "r/AI_Agents",
+   "url": "https://reddit.com/r/AI_Agents/comments/1y573er/my_coding_agents_arent_allowed_to_mark_their_own/",
+   "posted_at": "2026-11-25T15:16:28+02:00",
+   "engagement": {
+    "score": 8,
+    "comments": 54
+   },
+   "native_score": 116,
+   "percentile": 0.2,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 13,
+   "title": "Three Grok Bot leads running crews of headless Claude Code workers, with honest numbers",
+   "platform": "x",
+   "author": "@cargo_pete",
+   "url": "https://x.com/cargo_pete/status/2125888737821532201",
+   "posted_at": "2026-11-26T11:45:46+02:00",
+   "engagement": {
+    "likes": 2,
+    "reposts": 0,
+    "replies": 2,
+    "bookmarks": 0
+   },
+   "native_score": 4,
+   "percentile": 0.125,
+   "summary": "In the linked write-up, three Grok Bot assistants each lead one of the author’s open-source projects and direct headless Claude Code workers on a ThinkPad, with a daily routine of sweeps, lead hunts and a weekly scorecard; he presses send on everything. After about 10 days: 8 stars, 5 forks, about 20 tarball downloads, 0 users, and per-lead demos converted 0 of 8.",
+   "try_it": "Give each assistant one project and a weekly scorecard so you can see whether its routines produce results.",
+   "caveats": "Self-reported; the author says the zero users is mostly down to his small audience."
+  }
+ ]
+}
