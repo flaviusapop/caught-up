@@ -1,0 +1,403 @@
+{
+ "week": 49,
+ "start": "2026-11-30",
+ "window": "Mon Nov 30, 2026 00:00 to Sun Dec 6, 2026 23:59, Europe/Bucharest",
+ "method": "Kept only posts that describe a concrete, reusable workflow, skill, prompt, setup or routine the author actually ran; dropped news, opinions, memes, jailbreaks, questions with no worked answer from the author, video-only showcases, repackaged summaries of someone else’s workflow, gated lead magnets, token and points promotions, and vendor marketing, and kept one copy per workflow. Each post was scored inside its own platform (X: likes + reposts × 2 + replies; Reddit: score + comments × 2), given a percentile inside that platform ((N − rank + 1) / N), and the two platforms were merged by percentile. Ties went to the post with the larger lead over the next post on its own platform.",
+ "pools": {
+  "reddit": 10,
+  "x": 11
+ },
+ "items": [
+  {
+   "rank": 1,
+   "title": "Claude Code on a laptop as IT help for a family printing business",
+   "platform": "reddit",
+   "author": "u/rand1214342",
+   "community": "r/ClaudeCode",
+   "url": "https://reddit.com/r/ClaudeCode/comments/1ybiwtk/claude_code_reinvented_my_mother_in_laws_business/",
+   "posted_at": "2026-12-03T05:01:35+02:00",
+   "engagement": {
+    "score": 838,
+    "comments": 177
+   },
+   "native_score": 1192,
+   "percentile": 1.0,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 2,
+   "title": "A /fix-layout-shift skill that finds and fixes content that jumps",
+   "platform": "x",
+   "author": "@emilkowalski",
+   "url": "https://x.com/emilkowalski/status/2128144147479708045",
+   "posted_at": "2026-12-02T17:07:58+02:00",
+   "engagement": {
+    "likes": 3775,
+    "reposts": 136,
+    "replies": 67,
+    "bookmarks": 3999
+   },
+   "native_score": 4114,
+   "percentile": 1.0,
+   "summary": "The author, a design engineer, released a skill that searches an app for content that jumps while it loads or updates (layout shift) and fixes it. It expands a prompt he shared the day before, and he suggests running it over the whole app from time to time. It is part of his public skills collection, which installs with one command.",
+   "try_it": "Run a layout-shift check over one page of your app (images without set sizes, late-loading fonts, banners that push content down) and fix the three worst jumps.",
+   "caveats": "The skills are free, but they promote the author’s paid AI for UI course; no before/after numbers are given."
+  },
+  {
+   "rank": 3,
+   "title": "Five design skills chained into one workflow: prototype, animate, break, review, learn taste",
+   "platform": "x",
+   "author": "@emilkowalski",
+   "url": "https://x.com/emilkowalski/status/2127373850170020019",
+   "posted_at": "2026-11-30T14:07:05+02:00",
+   "engagement": {
+    "likes": 3724,
+    "reposts": 140,
+    "replies": 86,
+    "bookmarks": 5225
+   },
+   "native_score": 4090,
+   "percentile": 0.909,
+   "summary": "The same author published workflows that chain his skills in the order he uses them. “Build Something New” takes one piece of UI from idea to shippable: /prototype builds two or three versions to pick from, /animate decides whether and how the chosen one should move, /break-ui tries it with worst-case demo data such as long names, /review-animations checks the motion, and /learn-taste saves your corrections so later runs follow them. The steps can run one by one or from a single prompt that stops after the prototype so you can pick.",
+   "try_it": "For your next UI change, ask the agent for three versions first, pick one, then ask it to test that version with worst-case data before polishing.",
+   "caveats": "The workflow pages sit on the author’s course site; the skills are free and the course is paid."
+  },
+  {
+   "rank": 4,
+   "title": "Two months of a 24/7 Hermes agent running a solo founder’s work and admin",
+   "platform": "reddit",
+   "author": "u/FrontBad6338",
+   "community": "r/hermesagent",
+   "url": "https://reddit.com/r/hermesagent/comments/1y8wxm4/two_months_of_running_hermes_247_and_i_dont_know/",
+   "posted_at": "2026-11-30T04:51:25+02:00",
+   "engagement": {
+    "score": 573,
+    "comments": 172
+   },
+   "native_score": 917,
+   "percentile": 0.9,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 5,
+   "title": "An “unreasonably ambitious” prompt paired with “as simple as possible, but not simpler”",
+   "platform": "x",
+   "author": "@marcb_xyz",
+   "url": "https://x.com/marcb_xyz/status/2129249693875962023",
+   "posted_at": "2026-12-05T18:21:01+02:00",
+   "engagement": {
+    "likes": 2032,
+    "reposts": 76,
+    "replies": 52,
+    "bookmarks": 3277
+   },
+   "native_score": 2236,
+   "percentile": 0.818,
+   "summary": "The author now adds an over-the-top instruction to agent tasks (“Be unreasonably ambitious. Make this 10x better…”) and always pairs it with “make this as simple as possible, but not simpler”, because in his experience agents overcomplicate.",
+   "try_it": "Run one task twice, once with your normal prompt and once with both lines added, and compare the two results side by side.",
+   "caveats": "One person’s impression with no examples or measured results; the second line is the useful check against the first."
+  }
+ ],
+ "runners_up": [
+  {
+   "rank": 6,
+   "title": "Hermes sorted 20 years of photos and a 25 GB music library for under $2",
+   "platform": "reddit",
+   "author": "u/Connect-Break7549",
+   "community": "r/hermesagent",
+   "url": "https://reddit.com/r/hermesagent/comments/1ya0aug/hermes_agent_cleaned_up_20_years_of_photos_and_a/",
+   "posted_at": "2026-12-01T12:49:28+02:00",
+   "engagement": {
+    "score": 612,
+    "comments": 109
+   },
+   "native_score": 830,
+   "percentile": 0.8,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 7,
+   "title": "A UI designer’s guide to working with Claude",
+   "platform": "x",
+   "author": "@matsugfx",
+   "url": "https://x.com/matsugfx/status/2128081018980540747",
+   "posted_at": "2026-12-02T12:57:07+02:00",
+   "engagement": {
+    "likes": 454,
+    "reposts": 43,
+    "replies": 45,
+    "bookmarks": 1246
+   },
+   "native_score": 585,
+   "percentile": 0.727,
+   "summary": "An X article the author wrote for one of his designers: take the free Anthropic Academy courses, keep one Claude project per client, write prompts like a design brief (task, context, audience, goal, constraints), turn repeated work into skills with the skill-creator skill, and connect Figma and Webflow while Figma stays the source of truth.",
+   "try_it": "Write your next design request to an AI as a brief with five lines: task, context, audience, goal and constraints.",
+   "caveats": "A beginner’s guide based on the author’s own studio practice, with no measured results."
+  },
+  {
+   "rank": 8,
+   "title": "What people have automated in their personal lives with Claude",
+   "platform": "reddit",
+   "author": "u/RichAdults",
+   "community": "r/ClaudeAI",
+   "url": "https://reddit.com/r/ClaudeAI/comments/1ybaywp/what_have_you_automated_in_your_personal_life/",
+   "posted_at": "2026-12-02T23:17:57+02:00",
+   "engagement": {
+    "score": 400,
+    "comments": 180
+   },
+   "native_score": 760,
+   "percentile": 0.7,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 9,
+   "title": "Moving every workflow into Orca: a coordinating agent, worktree sub-tasks and persistent bots",
+   "platform": "x",
+   "author": "@I_am_oil_oil",
+   "url": "https://x.com/I_am_oil_oil/status/2129080153192169779",
+   "posted_at": "2026-12-05T07:07:19+02:00",
+   "engagement": {
+    "likes": 352,
+    "reposts": 41,
+    "replies": 52,
+    "bookmarks": 451
+   },
+   "native_score": 486,
+   "percentile": 0.636,
+   "summary": "Written in Chinese. The author’s main thread (Antigravity) only coordinates and hands sub-topics to Codex agents running in parallel, each on its own branch and worktree, archived after the pull request merges. Recurring work goes to persistent bots with their own persona (SOUL) and file memory that consolidate the day’s chats into memory at 3 a.m.: a growth lead, a social media manager and a GitHub repo manager, which can @ each other.",
+   "try_it": "Split one recurring job (for example, weekly repo triage) into a bot with its own instructions file and a nightly step that writes the day’s decisions to a memory file.",
+   "caveats": "The author warns of a steep learning curve for people new to git, many orchestration options, higher demands on the model and extra context overhead from agents passing messages; not worth it for simple use."
+  },
+  {
+   "rank": 10,
+   "title": "A developer console for agent-built games: saved states, quick start and a recording mode",
+   "platform": "reddit",
+   "author": "u/rtm349",
+   "community": "r/ClaudeCode",
+   "url": "https://reddit.com/r/ClaudeCode/comments/1ya9h30/if_youre_doing_game_dev_i_highly_suggest_you_try/",
+   "posted_at": "2026-12-01T19:31:25+02:00",
+   "engagement": {
+    "score": 318,
+    "comments": 23
+   },
+   "native_score": 364,
+   "percentile": 0.6,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 11,
+   "title": "Three ambition skills used to turn five years of podcast notes into an Obsidian wiki",
+   "platform": "x",
+   "author": "@daniel_mac8",
+   "url": "https://x.com/daniel_mac8/status/2127940713040035952",
+   "posted_at": "2026-12-02T03:39:35+02:00",
+   "engagement": {
+    "likes": 344,
+    "reposts": 12,
+    "replies": 20,
+    "bookmarks": 575
+   },
+   "native_score": 388,
+   "percentile": 0.545,
+   "summary": "The author passes a simple idea through three skills in a row (/be-ambitious, /be-delusional, /move-37) and used the pattern to turn five years of podcast notes into an agent-searchable wiki in Obsidian.",
+   "try_it": "Write a short skill that asks the agent for the boldest version of a plan, then a second pass that cuts it back to what can ship.",
+   "caveats": "The skills’ contents are not shared in the post, and the result is described, not shown."
+  },
+  {
+   "rank": 12,
+   "title": "Start your first agent with one job, one or two tools and 10 real test cases",
+   "platform": "reddit",
+   "author": "u/Ganesh_1602",
+   "community": "r/AI_Agents",
+   "url": "https://reddit.com/r/AI_Agents/comments/1y9vx98/most_peoples_first_ai_agent_fails_because_they/",
+   "posted_at": "2026-12-01T08:21:27+02:00",
+   "engagement": {
+    "score": 73,
+    "comments": 80
+   },
+   "native_score": 233,
+   "percentile": 0.5,
+   "summary": "The author’s five steps: give the agent exactly one job (for example, say which emails need a reply), use only one or two tools, test it on 10 real examples before trusting it, write down every mistake, and fix them one at a time before adding the next feature. His first agent had eight tools and a huge prompt and failed; the second did one thing and worked from day one.",
+   "try_it": "Pick one job for an agent, collect 10 real examples, and log every wrong answer before adding a second tool.",
+   "caveats": "General advice from one person’s experience, with no numbers; the same account posted a similar list the next day."
+  },
+  {
+   "rank": 13,
+   "title": "One AGENTS.md and one skills folder symlinked into Claude, Codex, Cursor and Antigravity",
+   "platform": "x",
+   "author": "@akacronos",
+   "url": "https://x.com/akacronos/status/2127502791522316510",
+   "posted_at": "2026-11-30T22:39:27+02:00",
+   "engagement": {
+    "likes": 232,
+    "reposts": 8,
+    "replies": 20,
+    "bookmarks": 551
+   },
+   "native_score": 268,
+   "percentile": 0.455,
+   "summary": "The author keeps a single AGENTS.md and a single skills folder in a git repo, with an idempotent install script that symlinks them into each tool’s expected location (CLAUDE.md for Claude Code, AGENTS.md elsewhere), and registers MCP servers once in T3 Code instead of in each tool. Gotcha: T3 Code starts Antigravity with an isolated home that links skills but not AGENTS.md, so his script links that too.",
+   "try_it": "Keep one rules file in a repo and symlink it to the file name each of your coding tools reads, then change rules only in that one file.",
+   "caveats": "The MCP part depends on T3 Code; the symlink part works with any tools."
+  },
+  {
+   "rank": 14,
+   "title": "From seven months of role bots to one agent per area with skills",
+   "platform": "reddit",
+   "author": "u/myLifeintheStack",
+   "community": "r/AI_Agents",
+   "url": "https://reddit.com/r/AI_Agents/comments/1yamt98/after_seven_months_running_a_team_of_role_bots_i/",
+   "posted_at": "2026-12-02T04:36:35+02:00",
+   "engagement": {
+    "score": 21,
+    "comments": 59
+   },
+   "native_score": 139,
+   "percentile": 0.4,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 15,
+   "title": "Reverse-engineering a brand’s design system from one URL",
+   "platform": "x",
+   "author": "@AmirMushich",
+   "url": "https://x.com/AmirMushich/status/2129375855214247962",
+   "posted_at": "2026-12-06T02:42:20+02:00",
+   "engagement": {
+    "likes": 85,
+    "reposts": 2,
+    "replies": 16,
+    "bookmarks": 121
+   },
+   "native_score": 105,
+   "percentile": 0.364,
+   "summary": "The author gave Claude Opus a company’s website address and asked it to reverse-engineer the brand: fonts, colours, grid, components, tone of voice and design tokens, written out as an HTML brand page. He shares the prompt in a follow-up.",
+   "try_it": "Ask an AI to document your own product’s design system from its live site, then compare the result with your official guidelines to find gaps.",
+   "caveats": "The output is unofficial and may be wrong; using another company’s brand this way can raise copyright and trademark issues."
+  },
+  {
+   "rank": 16,
+   "title": "Give an agent access in four steps: read-only, draft, small undoable actions, then big ones",
+   "platform": "reddit",
+   "author": "u/Ganesh_1602",
+   "community": "r/AI_Agents",
+   "url": "https://reddit.com/r/AI_Agents/comments/1yaw7py/stop_giving_your_ai_agent_full_access_on_day_one/",
+   "posted_at": "2026-12-02T13:26:21+02:00",
+   "engagement": {
+    "score": 9,
+    "comments": 65
+   },
+   "native_score": 139,
+   "percentile": 0.3,
+   "summary": "The author’s order: read-only first; then drafts that a human sends; then small actions that can be undone in seconds (labels, moving files); and only after weeks without mistakes, big actions such as sending, deleting or paying. Most of his agents never go past drafts. His rule: if it can’t be undone easily, the agent shouldn’t do it alone.",
+   "try_it": "List what your agent can do today and mark each action read, draft, undoable or irreversible; remove anything irreversible it does alone.",
+   "caveats": "General advice with no incidents or numbers."
+  },
+  {
+   "rank": 17,
+   "title": "A small CLI to see every coding-agent session, task status and open pull request",
+   "platform": "x",
+   "author": "@tadeodonegana",
+   "url": "https://x.com/tadeodonegana/status/2127888222642639306",
+   "posted_at": "2026-12-02T00:11:01+02:00",
+   "engagement": {
+    "likes": 34,
+    "reposts": 3,
+    "replies": 20,
+    "bookmarks": 8
+   },
+   "native_score": 60,
+   "percentile": 0.273,
+   "summary": "The author built a simple command-line tool for his Codex and Claude sessions: live status of every task, open pull requests and whether they wait for review, editing of the global CLAUDE.md and AGENTS.md, and search over every live or past session. He adds features by prompting Claude when he needs them.",
+   "try_it": "Ask your coding agent to write a script that lists your open sessions and pull requests in one view.",
+   "caveats": "Built for his own needs; the demo data in the video is mocked."
+  },
+  {
+   "rank": 18,
+   "title": "Your agent’s Google access is about to have rules: a migration pattern",
+   "platform": "reddit",
+   "author": "u/rlnerd",
+   "community": "r/hermesagent",
+   "url": "https://reddit.com/r/hermesagent/comments/1ydaa0i/your_agents_google_access_is_about_to_have_rules/",
+   "posted_at": "2026-12-05T07:57:42+02:00",
+   "engagement": {
+    "score": 51,
+    "comments": 3
+   },
+   "native_score": 57,
+   "percentile": 0.2,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 19,
+   "title": "A DESIGN.md that joins a design book’s guidelines with a Figma design system for Claude Code",
+   "platform": "x",
+   "author": "@AdhamDannaway",
+   "url": "https://x.com/AdhamDannaway/status/2128872202523357638",
+   "posted_at": "2026-12-04T17:21:00+02:00",
+   "engagement": {
+    "likes": 22,
+    "reposts": 6,
+    "replies": 14,
+    "bookmarks": 37
+   },
+   "native_score": 48,
+   "percentile": 0.182,
+   "summary": "The author gave Claude Code a DESIGN.md that combines his book’s guidelines with a design system’s tokens, connected it to Figma, and shared the exact prompt he used to generate a hiring pipeline board with candidate cards by stage and filters.",
+   "try_it": "Write a short DESIGN.md with your product’s spacing, colours and type rules and add it to every UI request you give an agent.",
+   "caveats": "The author sells the book and the design system he uses here."
+  },
+  {
+   "rank": 20,
+   "title": "Gateway main-thread stalls on macOS: what was measured, what changed, and a permission gotcha",
+   "platform": "reddit",
+   "author": "u/haderach_ram",
+   "community": "r/openclaw",
+   "url": "https://reddit.com/r/openclaw/comments/1y8z6tm/gateway_mainthread_stalls_on_macos_what_i/",
+   "posted_at": "2026-11-30T06:48:15+02:00",
+   "engagement": {
+    "score": 2,
+    "comments": 2
+   },
+   "native_score": 6,
+   "percentile": 0.1,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 21,
+   "title": "A concept merch drop in one afternoon with Midjourney and Claude",
+   "platform": "x",
+   "author": "@RektCaprisun",
+   "url": "https://x.com/RektCaprisun/status/2128866923920359824",
+   "posted_at": "2026-12-04T17:00:01+02:00",
+   "engagement": {
+    "likes": 13,
+    "reposts": 0,
+    "replies": 3,
+    "bookmarks": 5
+   },
+   "native_score": 16,
+   "percentile": 0.091,
+   "summary": "The author used Claude to brainstorm a concept and taglines and turn them into a Midjourney prompt, picked from 20 generated versions, then had Claude Design lay out a set of seven print designs as editable artboards with the brand logo and swapped taglines until they worked.",
+   "try_it": "Use one AI to write the image prompt and another to place the chosen images into editable layouts, then do the final tagline edits yourself.",
+   "caveats": "A concept only, for a crypto brand, with no production or sales results."
+  }
+ ]
+}
