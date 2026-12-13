@@ -1,0 +1,175 @@
+{
+ "headline": "Memory and cost threads agree: keep whole sessions searchable, watch what your subagents read, and put hard limits on what an agent can send.",
+ "executive_read": [
+  "The best threads were <strong>measurements people ran on their own setups</strong>. A Hermes user compared seven memory setups on a month of his own history: markdown notes with full-text search tied the best at 76–78%, and summaries lost the exact details most questions needed. A second user dropped his memory tooling for a transcript search tool with FILE:LINE citations and says it worked better. Both used their own data and flagged how small the tests were.",
+  "The cost threads pointed the same way: <strong>the expense is the conversation you carry, not the work</strong>. One user priced two months of logs at $28,268 list and found 85% was cache reads and writes; another found subagents behind 87% of his week's cache reads. A series of about 500 benchmark runs landed on Opus alone for small jobs, many small Haiku pieces for big reviews, and Haiku then one Opus review for coding.",
+  "On operations, a Milan freelancer and a 62-person agency showed the same shape: <strong>agents do the prep, a person or a hard rule gates the send</strong>. The agency's one shared project per team and a freelancer's mistake log are both cheap to copy. r/hermesagent also ran a candid cost-of-ownership debate against off-the-shelf agents; r/OpenClaw returned nothing, and r/Hermes, r/cursor, r/LocalLLaMA, r/ChatGPT and r/OpenAI kept nothing."
+ ],
+ "for_our_setup": [
+  "Keep full session transcripts searchable (markdown or SQLite full-text) instead of relying on nightly summaries, and add a citation back to the exact line.",
+  "Run your own 40-question memory test on last month's sessions, with a few trick questions, before trusting any memory plugin.",
+  "Add the subagents folder to any usage check, dedupe by message ID and request ID, and cap how many subagents one task can start.",
+  "Write a handoff file before clearing a long session, and restart fresh after long idle gaps, since every resumed turn re-reads or rewrites the whole chat.",
+  "Give each bot a mistake log it reads before every job, and keep sends behind a person or a rule outside the model."
+ ],
+ "subs": {
+  "hermesagent": {
+   "note": "",
+   "threads": [
+    {
+     "id": "1yf5byz",
+     "summary": "A Hermes user had the agent run a bake-off of seven memory setups on a month of his own history (about 375 sessions), then asked 42 questions about work he really did, five of them trick questions about things that never happened. His results: markdown notes with SQLite full-text search scored 76–78%, self-hosted Honcho 77%, Hindsight 70–77%, plain markdown with ripgrep 70%, Mem0 60%, Limbic and ByteRover about 24%, no memory 1%. Every system passed the trick questions. He says exact details like PR numbers and commit hashes were what most questions needed, and nightly summaries throw those away, so saving whole sessions and searching them beat the clever options. He also found his previous memory tool had been crashing unnoticed for days. He runs Honcho plus a markdown folder in Obsidian now. He flags it as one person, 42 questions and about 7 points of noise, so Honcho versus the markdown folder is a tie; a later rerun of his vault scored 82%.",
+     "kp": [
+      "Keep whole sessions searchable; summaries lose the exact details (PR numbers, hashes) that real questions need.",
+      "The test is cheap to copy: take your last month of sessions and write 40 questions you can check, including a few trick ones.",
+      "His own memory tool had been broken for days without notice, so test your memory on a schedule."
+     ],
+     "quotes": [
+      "19trpd4ivku3o",
+      "19trpgvronxb4"
+     ]
+    },
+    {
+     "id": "1yirutn",
+     "summary": "A long-time OpenClaw and Hermes user vents that friends on off-the-shelf agents from big companies now get proactivity, follow-up, clean voice and outbound calling without the hundreds of hours he spent on memory systems, and asks whether others feel the same. The thread is the week's honest cost-of-ownership debate rather than a how-to. The top replies argue that building your own skills, memory and artifacts is the whole point, because handing that knowledge to one provider means lock-in, and that early tinkering and local privacy are worth slower, rougher tools.",
+     "kp": [
+      "The real trade is control and lock-in against setup time and brittleness; nobody in the thread claimed the DIY route was cheaper.",
+      "The strongest reply: skills, memory and artifacts you own are the asset, and they move with you between providers.",
+      "No measured comparison was given; treat it as sentiment, not evidence."
+     ],
+     "quotes": [
+      "19tzm66051dpc",
+      "19tzlgy031e3o"
+     ]
+    }
+   ]
+  },
+  "Hermes": {
+   "note": "Mostly memes and shrine posts about the Greek god; no agent content.",
+   "threads": []
+  },
+  "OpenClaw": {
+   "note": "Nothing in the window this week; the subreddit returned no posts to read.",
+   "threads": []
+  },
+  "AI_Agents": {
+   "note": "",
+   "threads": [
+    {
+     "id": "1ygpzlj",
+     "summary": "An agency of 62 people says 60 use Claude daily after a company-wide rollout that started with pilots in five departments. Its dashboard shows 9.4 actions per request, 4,700 updates made directly in Jira, Slack and Drive in 30 days and about 3,100 hours saved, an estimate he says leans on engineering and should be taken with salt. The setup: one shared Claude project per team with the same instructions and playbooks, written rules fixed in the instructions when Claude errs, connected tools (Jira, Confluence, Slack, Drive, Gmail, HubSpot, call recordings), limits written down (a morning digest cannot send or reply), and internal demos of what works. His advice: ask each team which recurring task eats the most hours and time it before Claude touches it.",
+     "kp": [
+      "One shared project per team with the same instructions turns one person's discovery into everyone's.",
+      "Write limits into the project, for example a digest that cannot send anything.",
+      "Time the task before automating it, or you will only have a feeling that things got faster."
+     ],
+     "quotes": [
+      "19tv9qw6w839e"
+     ]
+    },
+    {
+     "id": "1yg8jww",
+     "summary": "A user wrote a script that prices two months of his Claude Code logs (215,472 turns, 13,267 tasks) at API list prices, about $28,268. Re-reading the chat from cache was 51%, writing it to cache 34%, output 15%, and fresh input about $13. Repeated read-only checks cost $26 and any repeated call $504, so the money was not in the repeats. Half the total came from 6% of tasks, the dearest being $257 over 1,500 turns, and turns resuming 5+ minutes after a pause (after a permission wait, for example) wrote the whole chat to cache again, $4,686 more than reading it. His conclusion: the lever is a smaller chat per turn and a fresh start after long gaps. Script (taskreceipt) works offline on local logs.",
+     "kp": [
+      "Most spend was carrying the conversation, not the work: 85% went to cache reads and writes.",
+      "Long idle gaps are expensive because the next turn rewrites the whole chat to cache.",
+      "He offers a script that prices your own logs; list-price dollars may not match what a subscription actually counts."
+     ],
+     "quotes": [
+      "19ttxt9nurvr7",
+      "19tvki3gosf41"
+     ]
+    }
+   ]
+  },
+  "ClaudeAI": {
+   "note": "",
+   "threads": [
+    {
+     "id": "1yem4t8",
+     "summary": "A user who keeps many Claude Code sessions running for days wrote a small tool to replace auto-compaction. When a session drops below 60% context left and is idle, it asks the agent to update its handoff file and reply CONTEXT-READY, then runs /clear and tells the agent to continue from the handoff. It never interrupts a running turn, never types over what you are writing, and /loops survive. He says the first run refreshed 11 agents and all resumed cleanly; it needs tmux or herdr on Linux and is MIT-licensed. Commenters question what is different from compaction, and one points to a similar setup that keeps task state outside Claude so compaction is safe at 300k.",
+     "kp": [
+      "The pattern: agent writes its own handoff file first, then the context is cleared, then it resumes from the file.",
+      "Only act when the session is idle, so a running turn or your typing is never cut off.",
+      "Several readers asked why this is not just a better compact; the author's answer is control over what survives."
+     ],
+     "quotes": [
+      "19tqi1a6u50tc",
+      "19tr311mtu82s"
+     ]
+    },
+    {
+     "id": "1yhl7p4",
+     "summary": "A solo freelancer in Milan describes how much of his web and software studio runs through Claude Code on the €100 plan. A \"company brain\" folder holds his rules, one file per client and a procedure for each job type; corrections go into a mistake log that Claude reads before every job and that turns repeat mistakes into rules or checks. Calls recorded with Granola become client folders and quotes he reads and sends himself; a typed line like \"X paid me 500 euros\" triggers the e-invoice and CRM entry, and it stops if a VAT number is missing. Three separate agents (design, code, a simulated visitor) check a finished site before publishing, and a writer agent plus a reviewer agent prepare posts, publishing nothing if none pass. Email and WhatsApp are read-only, and he sends every client message himself.",
+     "kp": [
+      "Gates, not trust: it can read email and WhatsApp but he sends every client message, and a missing VAT number stops the invoice.",
+      "The agent that built a site never checks it; three other agents review design, code and behaviour.",
+      "A mistake log read before every job turns repeat errors into rules."
+     ],
+     "quotes": [
+      "19tz27jdo2wox"
+     ]
+    }
+   ]
+  },
+  "ClaudeCode": {
+   "note": "",
+   "threads": [
+    {
+     "id": "1yhoq1q",
+     "summary": "The fourth write-up in a series that tests whether handing work from Opus to cheaper models saves money, now with about 500 benchmark runs on real open-source codebases and 122 new runs of five ideas from this subreddit, with the pass/fail rules fixed before each run. His findings: on a big review job, many small Haiku pieces find nearly as many real errors as an Opus swarm ($0.49 against $1.88 for a Haiku-only team finding 77 errors against 85); on well-defined coding with tests, Haiku alone passes the hidden tests for about 5% of Opus's cost, and Haiku first then one Opus review recovers the extras at 61% less than Opus alone. Extra verification layers mostly added cost, and one sentence in the merge prompt (\"check each finding against the code and drop what you can't confirm\") cut false claims on one codebase but only by 28% on another. He turned this into a model-picking skill, whose automatic choices he has not tested yet. Cache reads are 85–98% of tokens but a smaller share of cost.",
+     "kp": [
+      "His rule of thumb: small jobs, Opus alone; big reviews, many small Haiku pieces; coding, Haiku then one Opus review.",
+      "A second layer of checking added 46% to 4.3x the cost for little gain.",
+      "Results are from his own repos and API prices; subscription limits may weigh cache reads differently."
+     ],
+     "quotes": [
+      "19tyhn3j2xk9w"
+     ]
+    },
+    {
+     "id": "1yhpsy9",
+     "summary": "A user says a small command-line tool that lets Claude search and filter its own session transcripts has worked better for him than every memory system, knowledge graph and note-retrieval setup he tried. The tool, tx, takes verbs such as what he asked for, what the agent concluded, or which commands it ran, scans about 10 GB of transcripts in under half a second, and returns short rows with a FILE:LINE citation so the agent can open the full record. A few lines in CLAUDE.md are enough for the agent to use it. Commenters report the same result from their own tools, and one asks for an evaluation against a plain memory file, which he does not give.",
+     "kp": [
+      "Searchable raw history with citations beat summaries for him, the same direction as the Hermes memory bake-off this week.",
+      "Citations matter: the agent can check a claim like \"I already fixed that\" instead of trusting a summary.",
+      "No benchmark was shared; the evidence is his own months of use."
+     ],
+     "quotes": [
+      "19txerie48bid",
+      "19txm39ynm344"
+     ]
+    },
+    {
+     "id": "1yjb58m",
+     "summary": "A Claude Code user who thought his limits had been cut found that one session ID had 44 subagent logs behind it, together 4.74B cache-read tokens, 87% of his week. Comparing two workweeks, main sessions read 3% fewer cache tokens while subagents were up 261%, so reading only the parent log would have hidden it. He says his turns before hitting the 5-hour limit dropped from 1,247–1,944 to 822 and 773. To check your own: filter by model, dedupe by message ID and request ID, and sum cache reads separately for the main files and the subagents folder. Commenters suggest limiting subagents to two, and one notes a coworker's agent spawned 80 subagents despite a cap of 10.",
+     "kp": [
+      "Sum usage for the subagents folder separately; parent logs alone can understate a week by most of its tokens.",
+      "Dedupe by message ID and request ID or streamed chunks inflate the totals.",
+      "Cap subagent count and say in the prompt that children should not spawn children."
+     ],
+     "quotes": [
+      "19u0wislkifmr",
+      "19u0zcpbaajkz"
+     ]
+    }
+   ]
+  },
+  "cursor": {
+   "note": "Mostly complaints about the company and plan changes; nothing with a setup or a measured result.",
+   "threads": []
+  },
+  "LocalLLaMA": {
+   "note": "Qwen 4 release chatter, politics and hardware threads; nothing reusable for agent workflows.",
+   "threads": []
+  },
+  "ChatGPT": {
+   "note": "Memes, selfie trends and GPT-6.3 Astra demos; no written workflows.",
+   "threads": []
+  },
+  "OpenAI": {
+   "note": "Model-launch reactions and news; nothing kept.",
+   "threads": []
+  }
+ }
+}

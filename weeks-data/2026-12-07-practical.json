@@ -1,0 +1,307 @@
+{
+ "week": 50,
+ "start": "2026-12-07",
+ "window": "Mon Dec 7, 2026 00:00 to Sun Dec 13, 2026 23:59, Europe/Bucharest",
+ "method": "Posts from Reddit (the week’s collected threads from ten subreddits) and X (about 17 public searches) were filtered to a written, reusable workflow, skill, prompt, setup or routine that the author says they ran, in AI agents and assistants, product and project work, trading with AI, or design and B2B marketing. News, opinions, launches and vendor promotion, memes, video-only showcases, question threads and list posts were dropped. Ranking: X score is likes + reposts × 2 + replies; Reddit score is score + comments × 2; each platform’s posts are ranked on their own and given a percentile (N − rank + 1) / N, then the two platforms are merged by percentile, with ties going to the post with the larger lead over its platform’s second place. Pools are what I could find and judge, not every post on either platform; the X search was thin this week, with many posts that were promo lists or hype, so the X pool is small. Entries already in this week’s Reddit brief are shown there instead.",
+ "pools": {
+  "reddit": 11,
+  "x": 5
+ },
+ "items": [
+  {
+   "rank": 1,
+   "title": "Stop Spotlight from indexing your code folder when running Claude Code agents all day",
+   "platform": "x",
+   "author": "@mhenrixon",
+   "url": "https://x.com/mhenrixon/status/2130361566247735634",
+   "posted_at": "2026-12-08T19:59:12+02:00",
+   "engagement": {
+    "likes": 8810,
+    "reposts": 317,
+    "replies": 278,
+    "bookmarks": 18838
+   },
+   "native_score": 9722,
+   "percentile": 1.0,
+   "summary": "The author says that on macOS, running several Claude Code agents continuously made Spotlight keep refreshing its search index for his ~/Code folder, and that excluding the folder freed a large amount of CPU under heavy load; he shows a before-and-after screenshot. The fix is one setting: add the folder as a directory Spotlight must not index.",
+   "try_it": "On a Mac that runs agents for long stretches, open Spotlight settings, add your code folder to the privacy list, and compare CPU use in Activity Monitor with a few agents running.",
+   "caveats": "One person’s screenshot, with no figures given in the post; it applies to macOS only, and the gain depends on how large and busy the folder is."
+  },
+  {
+   "rank": 2,
+   "title": "Personal apps that file rent, invoices and repair receipts from forwarded emails",
+   "platform": "reddit",
+   "author": "u/Feeling_Customer5775",
+   "community": "r/ClaudeAI",
+   "url": "https://reddit.com/r/ClaudeAI/comments/1yj8uob/im_beginning_to_build_personal_apps_for/",
+   "posted_at": "2026-12-12T19:22:10.176000+02:00",
+   "engagement": {
+    "score": 352,
+    "comments": 193
+   },
+   "native_score": 738,
+   "percentile": 1.0,
+   "summary": "A property owner says he builds personal web apps in a day or two instead of buying commercial ones. In his rental-portfolio app, he forwards emails and screenshots of invoices, payment confirmations and repair receipts to his own server, where an AI backend logs the payment or expense, attaches it to the right property, sets due dates on a calendar and opens or closes the work ticket. He says he now has very little manual input left, and he lists a second app for tracking his construction projects.",
+   "try_it": "Pick one paper-trail chore, forward its emails to an address you control, and have an agent file each one into a spreadsheet with a column for the source email.",
+   "caveats": "A self-described personal build with no code, costs or error rates shared; forwarding financial emails to a server means the sensitive data needs the same care as any other system."
+  },
+  {
+   "rank": 3,
+   "title": "Seven Hermes memory setups compared on a month of real sessions",
+   "platform": "reddit",
+   "author": "u/roborick1",
+   "community": "r/hermesagent",
+   "url": "https://reddit.com/r/hermesagent/comments/1yf5byz/i_tested_7_memory_setups_for_hermes_on_a_month_of/",
+   "posted_at": "2026-12-07T17:01:05.904000+02:00",
+   "engagement": {
+    "score": 162,
+    "comments": 177
+   },
+   "native_score": 516,
+   "percentile": 0.909,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 4,
+   "title": "Hand-off then clear instead of auto-compact for long Claude Code sessions",
+   "platform": "reddit",
+   "author": "u/Benjmhart",
+   "community": "r/ClaudeAI",
+   "url": "https://reddit.com/r/ClaudeAI/comments/1yem4t8/i_stopped_letting_my_claude_code_agents_compact/",
+   "posted_at": "2026-12-07T00:06:48.086000+02:00",
+   "engagement": {
+    "score": 283,
+    "comments": 61
+   },
+   "native_score": 405,
+   "percentile": 0.818,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 5,
+   "title": "Four-model chain for ad concepts: each model is told to beat the last one’s ten ideas",
+   "platform": "x",
+   "author": "@frankyecom",
+   "url": "https://x.com/frankyecom/status/2129712503227568340",
+   "posted_at": "2026-12-07T01:00:03+02:00",
+   "engagement": {
+    "likes": 192,
+    "reposts": 15,
+    "replies": 10,
+    "bookmarks": 357
+   },
+   "native_score": 232,
+   "percentile": 0.8,
+   "summary": "The author, who writes ad concepts for direct-to-consumer products, shares the exact four-step chain behind what he calls some of his best-performing concepts. Claude drafts ten concepts from a product URL and a description of the target customer, a second model is told to outperform them, a third is told to make them more dramatic, and a fourth refines them for curiosity, watch time and conversion, each time with full freedom to replace weaker ideas.",
+   "try_it": "Take one product page, generate ten concepts in one model, paste them into a second model with the instruction to beat them, and keep the ideas that survive two rounds.",
+   "caveats": "The performance claim is the author’s own, with no numbers; the prompts flatter each model to compete, and the author sells marketing services."
+  }
+ ],
+ "runners_up": [
+  {
+   "rank": 6,
+   "title": "Does handing Opus work to cheaper models save money? About 500 benchmark runs",
+   "platform": "reddit",
+   "author": "u/BeginningSir7334",
+   "community": "r/ClaudeCode",
+   "url": "https://reddit.com/r/ClaudeCode/comments/1yhoq1q/does_delegating_from_opus_to_cheaper_models/",
+   "posted_at": "2026-12-10T19:43:40.201000+02:00",
+   "engagement": {
+    "score": 268,
+    "comments": 62
+   },
+   "native_score": 392,
+   "percentile": 0.727,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 7,
+   "title": "One flower-cultivation worker with no coding background built 13 linked web apps",
+   "platform": "reddit",
+   "author": "u/Zukas",
+   "community": "r/ClaudeAI",
+   "url": "https://reddit.com/r/ClaudeAI/comments/1yiobaw/update_my_boss_asked_my_to_appify_our_entire/",
+   "posted_at": "2026-12-12T00:30:22.778000+02:00",
+   "engagement": {
+    "score": 189,
+    "comments": 46
+   },
+   "native_score": 281,
+   "percentile": 0.636,
+   "summary": "An employee of a small flower cultivation company says his boss asked him to put the business on apps in 30 days, and four months later he has 13 working web apps behind one company login. His advice early on was to make each tool its own separate app, which let him work on unrelated projects at once, and he started with the weekly harvest tool because a weekly cycle gave time to fix problems before the next one.",
+   "try_it": "List the recurring tasks of one team, pick the one that runs weekly, and build only that as a small separate app first so a fix can wait for next week’s run.",
+   "caveats": "One person’s account with no code, costs or testing details shared, and a business handling regulatory records, so check what is stored before sharing it with staff."
+  },
+  {
+   "rank": 8,
+   "title": "Mine real comment sections for software ideas with four parallel Claude Code subagents",
+   "platform": "x",
+   "author": "@EXM7777",
+   "url": "https://x.com/EXM7777/status/2131448983541395836",
+   "posted_at": "2026-12-11T20:00:12+02:00",
+   "engagement": {
+    "likes": 87,
+    "reposts": 4,
+    "replies": 19,
+    "bookmarks": 193
+   },
+   "native_score": 114,
+   "percentile": 0.6,
+   "summary": "The author describes a four-step setup: have Claude Code start four subagents that read YouTube and X replies, social comments and Reddit or niche forums for phrases such as “is there a tool that” or “i’d pay for”, and save 40 to 60 quotes with links to a file. Next it groups them and keeps only problems at least three people raise that cost time or money, then you pick one simple fix and save three validated ideas to a second file.",
+   "try_it": "Search one niche’s comments for the phrase “is there a tool that”, save 20 quotes with links to a file, and keep only the problems at least three different people raise.",
+   "caveats": "A how-to with no result shown; the post suggests tools such as Apify and Firecrawl, which are paid services, and comment data may be incomplete or biased toward complainers."
+  },
+  {
+   "rank": 9,
+   "title": "A freelancer who automated a web studio with a company-brain folder and review agents",
+   "platform": "reddit",
+   "author": "u/Embarrassed_Steak309",
+   "community": "r/ClaudeAI",
+   "url": "https://reddit.com/r/ClaudeAI/comments/1yhl7p4/i_am_a_freelancer_and_i_have_automated_almost_my/",
+   "posted_at": "2026-12-10T17:20:15.530000+02:00",
+   "engagement": {
+    "score": 127,
+    "comments": 57
+   },
+   "native_score": 241,
+   "percentile": 0.545,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 10,
+   "title": "A transcript search command-line tool that beat his memory systems",
+   "platform": "reddit",
+   "author": "u/dangerousdotnet",
+   "community": "r/ClaudeCode",
+   "url": "https://reddit.com/r/ClaudeCode/comments/1yhpsy9/claude_transcript_search_tool_works_better_than/",
+   "posted_at": "2026-12-10T20:26:36.787000+02:00",
+   "engagement": {
+    "score": 93,
+    "comments": 26
+   },
+   "native_score": 145,
+   "percentile": 0.455,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 11,
+   "title": "A 24-run test: Claude Code and Codex each skip the other’s skills folder",
+   "platform": "x",
+   "author": "@stas_sorokin_",
+   "url": "https://x.com/stas_sorokin_/status/2130409461927858633",
+   "posted_at": "2026-12-08T23:09:31+02:00",
+   "engagement": {
+    "likes": 6,
+    "reposts": 0,
+    "replies": 26,
+    "bookmarks": 3
+   },
+   "native_score": 32,
+   "percentile": 0.4,
+   "summary": "The author reports running 24 sessions on an 85-file repo with four mandatory team rules in skill files. He says Codex followed all rules from a .agents/skills folder while Claude Code passed 4 of 24 there, that Codex scored 0 of 24 from a .claude/skills folder, and that a symlink from .claude/skills to .agents/skills got Claude Code to 24 of 24.",
+   "try_it": "If you use two coding agents, put the skills in one folder, link the other tool’s folder to it with a symlink, and run one task whose result depends on a skill rule to see that both obey it.",
+   "caveats": "A small test by an author who may sell tooling, on specific tool versions that will change; the numbers are the author’s and not independently checked."
+  },
+  {
+   "rank": 12,
+   "title": "Claude rolled out to a 62-person agency with one shared project per team",
+   "platform": "reddit",
+   "author": "u/max_gladysh",
+   "community": "r/AI_Agents",
+   "url": "https://reddit.com/r/AI_Agents/comments/1ygpzlj/we_rolled_out_claude_companywide_60_of_62_people/",
+   "posted_at": "2026-12-09T15:25:55.790000+02:00",
+   "engagement": {
+    "score": 94,
+    "comments": 23
+   },
+   "native_score": 140,
+   "percentile": 0.364,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 13,
+   "title": "Habits that cut Claude Code usage: fresh sessions, early compact, Opus to plan and Sonnet to type",
+   "platform": "reddit",
+   "author": "u/Obvious_Gap_5768",
+   "community": "r/ClaudeCode",
+   "url": "https://reddit.com/r/ClaudeCode/comments/1yf33x5/what_actually_cut_my_claude_code_usage_after/",
+   "posted_at": "2026-12-07T15:24:57.639000+02:00",
+   "engagement": {
+    "score": 65,
+    "comments": 32
+   },
+   "native_score": 129,
+   "percentile": 0.273,
+   "summary": "A maintainer of a popular open-source tool lists the habits he says keep his usage low: start a new chat for new work with a short handoff file, compact earlier and say what to keep, let the big model plan and review while Sonnet subagents implement from a tight spec, run /context once to see what is loaded, and keep CLAUDE.md to about a page of rules and pointers.",
+   "try_it": "At the start of your next session run /context, remove any tool server you installed once to try, and trim CLAUDE.md to rules and pointers.",
+   "caveats": "His own habits, with no measured before-and-after figures in the post."
+  },
+  {
+   "rank": 14,
+   "title": "Using Claude as a trading research assistant: attack your own thesis and review the last 20 trades",
+   "platform": "x",
+   "author": "@YousufTrades",
+   "url": "https://x.com/YousufTrades/status/2131102393123160331",
+   "posted_at": "2026-12-10T21:02:59+02:00",
+   "engagement": {
+    "likes": 15,
+    "reposts": 0,
+    "replies": 5,
+    "bookmarks": 12
+   },
+   "native_score": 20,
+   "percentile": 0.2,
+   "summary": "The author lists what he uses Claude for: pasting an earnings release and asking what matters versus noise, asking it to argue against a trade thesis before entering, and pasting his last 20 trades to look for patterns, where he says it showed that most of his losers followed a loss. He lists what he does not use it for: choosing entries, predicting, or trusting numbers unchecked.",
+   "try_it": "Paste your last 20 trades and ask for patterns in the losers, including what happened in the trade just before each one.",
+   "caveats": "The finding is the author’s own, with no data shown, and it is a swing-trading routine rather than intraday scalping."
+  },
+  {
+   "rank": 15,
+   "title": "Two months of Claude Code logs priced at API list price: where the money went",
+   "platform": "reddit",
+   "author": "u/mage_dj",
+   "community": "r/AI_Agents",
+   "url": "https://reddit.com/r/AI_Agents/comments/1yg8jww/i_priced_2_months_of_my_claude_code_logs_at_api/",
+   "posted_at": "2026-12-08T23:16:00.092000+02:00",
+   "engagement": {
+    "score": 14,
+    "comments": 49
+   },
+   "native_score": 112,
+   "percentile": 0.182,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  },
+  {
+   "rank": 16,
+   "title": "Subagent logs hidden behind a week of Claude Code usage",
+   "platform": "reddit",
+   "author": "u/the-worst-dev",
+   "community": "r/ClaudeCode",
+   "url": "https://reddit.com/r/ClaudeCode/comments/1yjb58m/i_thought_anthropic_nerfed_my_limits_turns_out_my/",
+   "posted_at": "2026-12-12T21:03:52.779000+02:00",
+   "engagement": {
+    "score": 70,
+    "comments": 20
+   },
+   "native_score": 110,
+   "percentile": 0.091,
+   "summary": "Covered in this week’s Reddit brief.",
+   "try_it": null,
+   "caveats": null
+  }
+ ]
+}
