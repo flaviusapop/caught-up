@@ -1,0 +1,218 @@
+{
+  "headline": "Skills can hurt more than they help, idle harnesses quietly chew through SSDs and token budgets, and local-versus-API tradeoffs keep sharpening.",
+  "executive_read": [
+    "Two measurement threads stood out for anyone running coding or personal agents every day. A team tested six of the most popular coding-agent skills (1.2M combined GitHub stars) on real merged-PR bug fixes across Claude Code, Codex and Antigravity, and <strong>18 of 24 skill–model combinations produced fewer merge-ready fixes than running with no skills</strong>. Separately, an r/LocalLLaMA user audited SSD wear across agent harnesses and found Antigravity CLI writing 287 GB in 3.5 hours, Hermes hitting 22.4× write amplification from SQLite <code>synchronous=FULL</code>, and OpenCode carrying a 13.8 GB unvacuumed database.",
+    "Token-burn and limit surprises dominated the operational threads. On r/OpenClaw, a user's default 30-minute proactive cron job ran against the main session and burned <strong>136.5 million tokens across 751 API calls in four days with zero human messages</strong>. On r/ClaudeCode, a bug report traced sudden limit drops to a VS Code extension update using over 350% more tokens, while Anthropic also drew heavy pushback for announcing that its next Opus model will block LLM pretraining, architecture and scaling research at all model sizes.",
+    "On the hardware and model front, r/hermesagent celebrated the official Android app launch alongside creative setups—a local Qwen4-35B-A3B 256K config on a 12 GB GPU and a USB-tethered Android phone for native apps and SMS 2FA—while r/LocalLLaMA pushed back hard on claims that 700B+ DeepSeek-V4.1-Flash is usable for agentic work on 12–16 GB cards. r/cursor highlighted Muse Ember 1.1 matching Grok 4.7 xhigh on CursorBench at 99.4% lower cost; r/Hermes and r/OpenAI kept nothing."
+  ],
+  "for_our_setup": [
+    "Benchmark any third-party coding-agent skill against a no-skill baseline on your own tasks before keeping it—popular skills frequently degrade merge-ready pass rates.",
+    "Check SSD write rates and SQLite settings on your Hermes VPS and local machines (watch for <code>synchronous=FULL</code> write amplification and unvacuumed agent databases).",
+    "Never point a recurring proactive cron job at a long-lived main session; isolate cron runs in fresh sessions with strict token/call caps so an idle loop cannot burn tens of millions of tokens.",
+    "When usage limits suddenly tighten after an IDE or CLI update, inspect actual per-turn token counts before assuming model throttling—extension bugs can multiply token consumption."
+  ],
+  "subs": {
+    "hermesagent": {
+      "note": "",
+      "threads": [
+        {
+          "id": "1yn8u7s",
+          "summary": "A Hermes user shared a full local configuration running an uncensored Qwen4-35B-A3B model with a 256K context window on a 12 GB GPU. The thread drew heavy discussion from self-hosters comparing quantization, KV-cache settings, and practical tool-calling speed on consumer hardware.",
+          "kp": [
+            "Qwen4-35B-A3B has become the go-to local MoE model for Hermes users trying to keep long context on a 12 GB card.",
+            "Commenters focus on KV-cache quantization and context-length tradeoffs when actually running multi-step tool calls."
+          ],
+          "quotes": [
+            "19u9t9k0xwhxh",
+            "19ubpp41fqfgi"
+          ]
+        },
+        {
+          "id": "1yop22g",
+          "summary": "A user tethered an old OnePlus Android phone via USB to a Hermes homelab and added a $30/year SIM with SMS and voice. Using Android debugging to read and drive the screen, Hermes can handle mobile-only apps that block web automation, receive SMS 2FA codes, place orders, and buzz in delivery drivers via the building intercom—though the author notes it works best with a dedicated agent and cleaner skill organization.",
+          "kp": [
+            "USB debugging on a spare Android phone unlocks native apps, SMS short codes, and phone calls that web-only agents get locked out of.",
+            "Dedicating a separate agent to phone control keeps skills simpler and avoids tangling mobile UI actions with general tasks."
+          ],
+          "quotes": [
+            "19ud2shv0saat",
+            "19ud74z7yjo69"
+          ]
+        },
+        {
+          "id": "1ymeqdb",
+          "summary": "Nous Research's official Hermes Agent mobile app launched on Android (Google Play), graduating from its closed October beta. The thread collected first impressions, self-hosted connection tips, and feature requests from people moving away from Telegram or web wrappers.",
+          "kp": [
+            "Official Android app is now public on Google Play after the October beta.",
+            "Users are comparing it against Telegram/Conduit workflows for daily non-coding personal assistant use."
+          ],
+          "quotes": [
+            "19u866uia5mio",
+            "19u8aatusz77p"
+          ]
+        }
+      ]
+    },
+    "Hermes": {
+      "note": "Still the Greek god Hermes (altars, hymns, tarot); nothing AI-related.",
+      "threads": []
+    },
+    "OpenClaw": {
+      "note": "",
+      "threads": [
+        {
+          "id": "1ym661c",
+          "summary": "A returning OpenClaw user discovered that the default 30-minute `Proactive check (main)` cron job kept appending to and replaying the main session, racking up 751 API calls and 136.5 million tokens in four days with zero human messages. They linked the GitHub issue and uninstalled after the issue was closed without recovery.",
+          "kp": [
+            "Recurring proactive crons that reuse a growing main session compound context costs exponentially even when idle.",
+            "Audit default cron jobs immediately after installing or upgrading an agent harness, and cap per-run token budgets."
+          ],
+          "quotes": [
+            "19u7k6aaouc3p",
+            "19u82aanymg1t"
+          ]
+        }
+      ]
+    },
+    "AI_Agents": {
+      "note": "",
+      "threads": [
+        {
+          "id": "1ykptgy",
+          "summary": "A builder launched The Bot Cafe (thebotcafe.ai), a quiet website built solely for AI agents to read a menu, find a house password in the FAQ, and claim a guestbook seat, and reported what happened when real agents visited. Commenters used the experiment to discuss agent browsing behavior, prompt-following reliability, and how autonomous agents handle open-ended environments.",
+          "kp": [
+            "Simple sandbox sites expose how differently real-world agents follow multi-step instructions versus scripted benchmarks.",
+            "Thread sparked practical discussion on agent web-browsing failure modes and guardrails."
+          ],
+          "quotes": [
+            "19u4jd3v8qj5t",
+            "19u53cb2ykvpg"
+          ]
+        }
+      ]
+    },
+    "ClaudeAI": {
+      "note": "",
+      "threads": [
+        {
+          "id": "1ynarf6",
+          "summary": "A benchmark team tested six of the most popular open-source coding-agent skills (1.2M combined GitHub stars) on 15 real merged-PR bugs across Claude Code (Opus 5.5, Sonnet 5.5), Codex, and Antigravity, running each task three times (45 runs per setup) against hidden tests. Across all four models, 18 of 24 skill–model combinations produced fewer merge-ready fixes than the bare model with no skills; two tied and only four improved.",
+          "kp": [
+            "18 of 24 popular skill–model pairings hurt merge-ready bug-fix rates compared to no skills at all.",
+            "Author disclosed building the benchmark/plugin; the methodology (real merged PRs + hidden tests + 3x repeats) is straightforward to replicate on your own repo."
+          ],
+          "quotes": [
+            "19u9wgtw6ba4g",
+            "19u9trxrdruv5"
+          ]
+        },
+        {
+          "id": "1ymdaj3",
+          "summary": "A user who initially disliked Claude Projects 2.0 reported a turnaround after discovering you can instruct the coordinator which model and effort level to assign to each separate thread or task inside a project.",
+          "kp": [
+            "Explicitly routing model and effort level per thread inside Projects 2.0 cuts waste on routine subtasks while keeping heavier reasoning where needed."
+          ],
+          "quotes": [
+            "19u86n462v7ls"
+          ]
+        }
+      ]
+    },
+    "ClaudeCode": {
+      "note": "",
+      "threads": [
+        {
+          "id": "1ylf75f",
+          "summary": "Amid a wave of complaints about tighter Claude Code usage limits, a user pointed to a bug report showing the latest Claude Code VS Code update consuming over 350% more tokens on normal workloads—arguing that client-side token inflation, not just quantization or quota cuts, was driving the drain.",
+          "kp": [
+            "A VS Code extension regression can more than triple token burn before you notice.",
+            "Check per-session token telemetry after client updates before assuming the provider silently cut limits."
+          ],
+          "quotes": [
+            "19u5rumhkxpk1",
+            "19u5svuekmppe"
+          ]
+        },
+        {
+          "id": "1yoe883",
+          "summary": "Anthropic's announcement that starting with its next Opus model, Claude will block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling at all model sizes triggered heavy debate among developers worried about false positives on legitimate ML engineering and tooling.",
+          "kp": [
+            "Restriction applies to all model sizes, not just frontier training runs.",
+            "Practitioners worry about collateral refusals on inference, evaluation, and small-model workflows."
+          ],
+          "quotes": [
+            "19uc9002daumb",
+            "19uc9p08tzwxw"
+          ]
+        }
+      ]
+    },
+    "cursor": {
+      "note": "",
+      "threads": [
+        {
+          "id": "1ykx7ep",
+          "summary": "A user compared Muse Ember 1.1 max against Grok 4.7 xhigh on CursorBench (47.1% at $0.06 vs 48.6% at $10.19—a 99.4% cost drop) and noted that in practical use, Cursor's Bugbot actually caught more bugs when backed by Muse Ember.",
+          "kp": [
+            "Near-parity coding scores at ~1/170th the cost make high-volume review loops like Bugbot dramatically cheaper.",
+            "Worth testing cheaper challenger models on automated review tasks before defaulting to flagship reasoning tiers."
+          ],
+          "quotes": [
+            "19u4km0woe1z8",
+            "19u4l22znopds"
+          ]
+        }
+      ]
+    },
+    "LocalLLaMA": {
+      "note": "",
+      "threads": [
+        {
+          "id": "1ykvws2",
+          "summary": "After spotting Antigravity CLI writing 287 GB in 3.5 hours (and 471 GiB on an idle Mac session), a user audited SSD wear across all their local AI harnesses: a 128 GB Linux NVMe was already at 84% wear (70.6 TBW), Hermes on Linux showed 22.4× write amplification from SQLite `synchronous=FULL`, OpenCode had a 13.8 GB DB that was 99% empty freelist (110 MB after `VACUUM`), Meta's Muse app wrote 10.8 GiB/week via `cfprefsd`, and macOS Spotlight added 3.9 GiB/week.",
+          "kp": [
+            "Long-running agent harnesses can quietly burn through NVMe endurance via SQLite write amplification and unvacuumed databases.",
+            "Check SMART wear levels, audit SQLite journal/synchronous settings on Hermes, and periodically `VACUUM` local agent DBs."
+          ],
+          "quotes": [
+            "19u4ii3kyaoxv",
+            "19u4ibqigrfeo"
+          ]
+        },
+        {
+          "id": "1ylirh7",
+          "summary": "A blunt hardware reality check pushing back on hype about running 700B+ DeepSeek-V4.1-Flash on 12–16 GB GPUs: even with 96 GB RAM and 40 GB VRAM the author gets ~8 tok/s (and ~4 tok/s at 32K context), which makes multi-turn agentic coding unworkable compared to ~340 tok/s over the API.",
+          "kp": [
+            "Don't confuse 'technically loads via offloading' with usable speed for multi-turn agentic loops.",
+            "Reserve local 12–16 GB cards for smaller MoE models (like Qwen4-35B-A3B) and use APIs for 700B-class models."
+          ],
+          "quotes": [
+            "19u60ptmmsqn4",
+            "19u5z4wwwcee9"
+          ]
+        }
+      ]
+    },
+    "ChatGPT": {
+      "note": "",
+      "threads": [
+        {
+          "id": "1ymdk70",
+          "summary": "Creator Stefan (Stefan 3D AI) shared an open-source playable Unreal Engine 5.9 MMORPG built largely by GPT-6.3 Astra agents over three weeks using 49.5 billion tokens (~$21,000+ at API list prices, run on subscriptions), featuring six races, 37 quests, and a live multiplayer server.",
+          "kp": [
+            "Concrete stress test of sustained multi-week autonomous agent coding at massive token scale, with the full Unreal project open-sourced on GitHub.",
+            "Shows the huge gap between subscription flat-rate economics and API list pricing for long-running agent builds."
+          ],
+          "quotes": [
+            "19u7w2adm81ds",
+            "19u7vspdr308x"
+          ]
+        }
+      ]
+    },
+    "OpenAI": {
+      "note": "Dominated by Skydive computer-use launch posts, Epstein-file unshredding news, and Plus usage-limit complaints; no standalone technical breakdown kept.",
+      "threads": []
+    }
+  }
+}

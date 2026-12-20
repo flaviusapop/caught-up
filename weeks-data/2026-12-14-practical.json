@@ -1,0 +1,246 @@
+{
+  "week": 51,
+  "start": "2026-12-14",
+  "window": "Mon Dec 14, 2026 00:00 to Sun Dec 20, 2026 23:59, Europe/Bucharest",
+  "method": "Posts from Reddit (this week’s collected threads from ten subreddits) and X (18 public searches plus 1 post lookup) were filtered to a concrete, reusable written workflow, skill, prompt, setup or routine that the author actually ran, across AI agents and assistants, product/project work, trading with AI, and design/B2B marketing. News, opinions, launches, repo lists, promo waves, memes, video-only showcases without written steps, and unanswered questions were dropped. Ranking: X native score = likes + reposts × 2 + replies; Reddit native score = score + comments × 2; percentile within each platform = (N − rank + 1) / N over the filtered pool; merged by percentile, with ties broken by the larger lead over that platform’s #2 (X #1 leads X #2 by 6.55× vs Reddit #1 leading Reddit #2 by 2.30×). Items already in Brief A or Brief B are auto-skipped by practical.py.",
+  "pools": {
+    "reddit": 5,
+    "x": 9
+  },
+  "items": [
+    {
+      "rank": 1,
+      "title": "17 curated UI and design prompts for coding agents (`aiforui.dev/prompts`)",
+      "platform": "x",
+      "author": "@emilkowalski",
+      "community": null,
+      "url": "https://x.com/emilkowalski/status/2132451577638044081",
+      "posted_at": "2026-12-14T14:24:00+02:00",
+      "engagement": {
+        "likes": 2652,
+        "reposts": 130,
+        "replies": 36,
+        "bookmarks": 4364
+      },
+      "native_score": 2948,
+      "percentile": 1,
+      "summary": "Design engineer Emil Kowalski published a standalone page collecting 17 specific prompts he sends to coding agents when building and polishing user interfaces. Rather than a generic prompt pack, each prompt targets recurring UI craft issues like layout, spacing, motion, and component polish that agents usually miss on a first pass.",
+      "try_it": "Open aiforui.dev/prompts, pick one polish prompt that matches a component you are shipping, and run it as a second pass after your coding agent finishes the functional draft.",
+      "caveats": "Focused on frontend UI craft rather than backend logic; results still depend on giving the agent screenshots or clear component context."
+    },
+    {
+      "rank": 2,
+      "title": "Put a live chat window inside the game or app you are building with Claude",
+      "platform": "reddit",
+      "author": "u/wipos",
+      "community": "r/ClaudeAI",
+      "url": "https://reddit.com/r/ClaudeAI/comments/1ymkndh/if_youre_building_a_game_with_claude_put_a_chat/",
+      "posted_at": "2026-12-16T23:06:22+02:00",
+      "engagement": {
+        "score": 2356,
+        "comments": 223
+      },
+      "native_score": 2802,
+      "percentile": 1,
+      "summary": "The author reports that stopping a game, taking screenshots, switching windows, and describing visual bugs was their biggest bottleneck when building with Claude. Their fix is embedding a lightweight chat overlay directly inside the running game connected to the active Claude session so bugs can be reported in place while playing.",
+      "try_it": "Add a dev-only toggleable overlay in your local app or game that posts your note (and optional current state/screenshot) straight to your active coding-agent session.",
+      "caveats": "Best suited for local interactive builds (games, UI prototypes); strip or gate the overlay behind a dev flag before shipping."
+    },
+    {
+      "rank": 3,
+      "title": "150-line Python agent-swarm prototype using git worktrees and a `pytest` verifier",
+      "platform": "x",
+      "author": "@arpit_bhayani",
+      "community": null,
+      "url": "https://x.com/arpit_bhayani/status/2134271291637051445",
+      "posted_at": "2026-12-19T14:55:03+02:00",
+      "engagement": {
+        "likes": 349,
+        "reposts": 18,
+        "replies": 65,
+        "bookmarks": 436
+      },
+      "native_score": 450,
+      "percentile": 0.889,
+      "summary": "Arpit Bhayani lays out a concrete 100–150 line Python exercise to learn agent-swarm orchestration on any ~20-function repo without tests: a coordinator creates one JSON ticket per function, three worker threads pull tickets in separate git worktrees to write `test_<function>.py`, a `pytest` verifier either passes or requeues with the error (capped at 3 retries), and the coordinator merges only passing test files.",
+      "try_it": "Clone a small untested Python repo, implement the JSON-file queue + 3 git-worktree workers + `pytest` verifier loop with a 3-retry cap, and inspect where workers collide or stall.",
+      "caveats": "Designed as a learning prototype for state management, worktree isolation, and retry caps rather than a drop-in production runner."
+    },
+    {
+      "rank": 4,
+      "title": "Local Hermes setup with uncensored Qwen4-35B-A3B and 256K context on a 12 GB GPU",
+      "platform": "reddit",
+      "author": "u/__smb",
+      "community": "r/hermesagent",
+      "url": "https://reddit.com/r/hermesagent/comments/1yn8u7s/my_local_hermes_setup_uncensored_qwen435ba3b_with/",
+      "posted_at": "2026-12-17T19:49:26+02:00",
+      "engagement": {
+        "score": 1014,
+        "comments": 103
+      },
+      "native_score": 1220,
+      "percentile": 0.8,
+      "summary": "A self-hoster shared their full local Hermes Agent configuration running an uncensored Qwen4-35B-A3B MoE model with 256K context on a single 12 GB graphics card, sparking detailed tuning notes in the comments on Basalt forks and KV-cache settings.",
+      "try_it": "Check the thread's config notes and test Qwen4-35B-A3B on your local GPU before paying API rates for routine offline agent turns.",
+      "caveats": "Already covered in Brief B this week; performance depends heavily on GPU generation and quantization choices."
+    },
+    {
+      "rank": 5,
+      "title": "Split Hermes Agent across four Tailscale machines with isolated project profiles and Honcho",
+      "platform": "x",
+      "author": "@witcheer",
+      "community": null,
+      "url": "https://x.com/witcheer/status/2132513446910734559",
+      "posted_at": "2026-12-14T18:30:00+02:00",
+      "engagement": {
+        "likes": 129,
+        "reposts": 7,
+        "replies": 18,
+        "bookmarks": 213
+      },
+      "native_score": 161,
+      "percentile": 0.778,
+      "summary": "Details a multi-month daily Hermes Agent architecture across four Tailscale machines: one profile per project (each with its own skills, memory, crons, and gateway), a shared user peer with separate AI peers in self-hosted Honcho so preferences carry over without leaking project context, a private Matrix `#agents` room capped at four bot-to-bot hops, and a hard rule that only a human can approve pushes, merges, or restarts.",
+      "try_it": "Create separate agent profiles per workstream so skills and project memory stay isolated, and add an explicit hop cap plus human-only approval rule for any cross-agent channel.",
+      "caveats": "Summarizes another practitioner's setup rather than the poster's own; running four hosts plus Matrix and self-hosted Honcho is overkill for single-machine users."
+    }
+  ],
+  "runners_up": [
+    {
+      "rank": null,
+      "title": "Connect Hermes Agent and Claude Code to Honcho for one shared memory layer",
+      "platform": "x",
+      "author": "@HermesWatcher",
+      "community": null,
+      "url": "https://x.com/HermesWatcher/status/2133985705743499703",
+      "posted_at": "2026-12-18T20:00:14+02:00",
+      "engagement": {
+        "likes": 84,
+        "reposts": 9,
+        "replies": 16,
+        "bookmarks": 88
+      },
+      "native_score": 118,
+      "percentile": 0.667,
+      "summary": "Demonstrates wiring both Hermes Agent (over Telegram) and Claude Code to the same Honcho memory store so updates sent to one assistant are automatically available when the other picks up a task, avoiding manual copy-pasting of plans across tools.",
+      "try_it": "Configure both your chat assistant and coding CLI to read/write the same Honcho workspace, send two short plan updates in chat, and verify the coding agent retrieves both without re-pasting.",
+      "caveats": "Requires running or subscribing to Honcho; shared memory can also propagate stale context unless you separate project peers."
+    },
+    {
+      "rank": null,
+      "title": "Pair local Qwen4-35B with offline Kiwix Wikipedia via `zim-mcp` for grounded local answers",
+      "platform": "reddit",
+      "author": "u/FilterJoe",
+      "community": "r/LocalLLaMA",
+      "url": "https://reddit.com/r/LocalLLaMA/comments/1ym0tr2/cool_combo_qwen4_35b_kiwixwikipedia/",
+      "posted_at": "2026-12-16T06:37:38+02:00",
+      "engagement": {
+        "score": 307,
+        "comments": 102
+      },
+      "native_score": 511,
+      "percentile": 0.6,
+      "summary": "The author pairs a local Qwen4-35B model with Kiwix offline Wikipedia ZIM files exposed as an MCP tool via `zim-mcp` and `supergateway`. They report noticeably fewer hallucinations and cited, encyclopedic answers completely offline on a MacBook Pro.",
+      "try_it": "Download the `nopic` Wikipedia ZIM file for Kiwix, expose it locally with `zim-mcp` + `supergateway`, and instruct your local model to cite the retrieved article before answering factual questions.",
+      "caveats": "Static offline snapshots lag breaking news, and the full Wikipedia ZIM needs substantial local disk space."
+    },
+    {
+      "rank": null,
+      "title": "Three-level agent context: `CLAUDE.md` importing `AGENTS.md` linking to on-demand `SKILL.md`",
+      "platform": "x",
+      "author": "@dani_avila7",
+      "community": null,
+      "url": "https://x.com/dani_avila7/status/2133997517679231028",
+      "posted_at": "2026-12-18T20:47:10+02:00",
+      "engagement": {
+        "likes": 93,
+        "reposts": 5,
+        "replies": 10,
+        "bookmarks": 100
+      },
+      "native_score": 113,
+      "percentile": 0.556,
+      "summary": "Highlights the three-tier context layout used in Anthropic's Rattle repo: `CLAUDE.md` contains a single line importing `AGENTS.md`, `AGENTS.md` holds general instructions and pointers to skills, and individual `SKILL.md` files load only when needed.",
+      "try_it": "Replace duplicate instructions in `CLAUDE.md` with a single import of `AGENTS.md` and move task-specific procedures out into `SKILL.md` files.",
+      "caveats": "Pattern observation from a public repo rather than a measured benchmark; verify your agent CLI supports the import syntax."
+    },
+    {
+      "rank": null,
+      "title": "`portal-mail`: isolated, draft-only Hermes profile for Gmail, Outlook, and Calendar triage",
+      "platform": "x",
+      "author": "@witcheer",
+      "community": null,
+      "url": "https://x.com/witcheer/status/2133978100153139534",
+      "posted_at": "2026-12-18T19:30:01+02:00",
+      "engagement": {
+        "likes": 86,
+        "reposts": 2,
+        "replies": 6,
+        "bookmarks": 105
+      },
+      "native_score": 96,
+      "percentile": 0.444,
+      "summary": "Packages a hardened Hermes Agent email-triage profile (`portal-mail`) that disables terminal, code execution, local files, web fetch, browser, image generation, and delegation across every interface, sets unattended approvals to deny, treats all email content as untrusted data, and installs a paused weekday 08:30 inbox brief using probed low-cost models (DeepSeek V4.1 Flash main).",
+      "try_it": "Review the profile's tool-disable list and apply the same deny-by-default lockdown (no shell, files, browser, or auto-send) to any agent that reads untrusted inbound email.",
+      "caveats": "Built for Nous Portal connectors; author's 1,758-call model-selection numbers are self-reported in the repo README."
+    },
+    {
+      "rank": null,
+      "title": "Tether a spare Android phone via USB + $30/yr SIM for Hermes native apps and SMS 2FA",
+      "platform": "reddit",
+      "author": "u/SirJohnSmythe",
+      "community": "r/hermesagent",
+      "url": "https://reddit.com/r/hermesagent/comments/1yop22g/you_should_give_hermes_an_old_android_phone_for/",
+      "posted_at": "2026-12-19T16:33:22+02:00",
+      "engagement": {
+        "score": 192,
+        "comments": 59
+      },
+      "native_score": 310,
+      "percentile": 0.4,
+      "summary": "Connects an old OnePlus phone to a Hermes homelab via USB debugging with a $30/year SIM so the agent can drive mobile-only apps, receive SMS short codes, and answer building intercom calls.",
+      "try_it": "Isolate mobile-app control in a dedicated agent profile before giving an agent ADB access to a spare phone.",
+      "caveats": "Already covered in Brief B this week; giving an agent SMS/2FA access increases security blast radius."
+    },
+    {
+      "rank": null,
+      "title": "Trim bloated `CLAUDE.md` files under 200 lines with `/context`, `/doctor`, and a 4-pile sort prompt",
+      "platform": "x",
+      "author": "@88n77n",
+      "community": null,
+      "url": "https://x.com/88n77n/status/2133934649772503447",
+      "posted_at": "2026-12-18T16:37:21+02:00",
+      "engagement": {
+        "likes": 61,
+        "reposts": 2,
+        "replies": 11,
+        "bookmarks": 26
+      },
+      "native_score": 76,
+      "percentile": 0.333,
+      "summary": "Points out that every line in `CLAUDE.md` is paid on every message and gives a concrete cleanup workflow: run `/context` and `/doctor`, then prompt Claude Code to sort every existing instruction into four piles—keep (always needed), skill (multi-step workflow), `.claude/rules/` (path-specific), or hook (must always run as code)—and rewrite `CLAUDE.md` under 200 lines.",
+      "try_it": "Run `/context` in your main repo, then ask Claude Code to sort `CLAUDE.md` into keep, skill, path rule, and hook before editing anything.",
+      "caveats": "Assumes Claude Code's rules/hooks/skills layout; review the proposed piles carefully so critical safety rules aren't accidentally dropped."
+    },
+    {
+      "rank": null,
+      "title": "Daily 8AM read-only 'morning grill' cron prompt to keep Hermes memory, skills, and tasks clean",
+      "platform": "x",
+      "author": "@hvnsen",
+      "community": null,
+      "url": "https://x.com/hvnsen/status/2134320706414624935",
+      "posted_at": "2026-12-19T18:11:24+02:00",
+      "engagement": {
+        "likes": 42,
+        "reposts": 2,
+        "replies": 2,
+        "bookmarks": 110
+      },
+      "native_score": 48,
+      "percentile": 0.111,
+      "summary": "Shares a copy-pasteable 8AM Hermes cron prompt that runs read-only over `MEMORY.md`, `USER.md`, skills, and tasks to flag contradictions, expired facts, deadlines within 7 days, untouched tasks, and duplicate skills—outputting at most 9 numbered yes/no recommendations (or `[SILENT]` if nothing is stale) and changing nothing until the user replies by number.",
+      "try_it": "Schedule a read-only weekly or daily audit routine that outputs numbered yes/no cleanup proposals and returns `[SILENT]` when nothing is stale, applying edits only after you approve by number.",
+      "caveats": "References custom local paths (`/opt/data/memory-migration/`); adapt the file paths to your own workspace and keep the read-only guardrail intact."
+    }
+  ]
+}
